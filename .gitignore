@@ -1,0 +1,18 @@
+# Build output
+*.elf
+*.o
+*.d
+build/
+
+# Local configuration
+.env
+
+# Host test binary
+tests/test_host
+/tmp/
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
